@@ -1,0 +1,13 @@
+{
+  "version": "0.1.67",
+  "major": 0,
+  "minor": 1,
+  "patch": 67,
+  "lastBuildTime": "2026-12-07T14:14:35Z",
+  "assetsVersion": 1,
+  "assetsCurrent": 1,
+  "jarUrl": "https://github.com/roysubs/DUNE/releases/download/v0.1.67/dune.jar",
+  "jarSha256": "fee740d81e9e36468311804d4d58b19d926c877d84058d400c5a9cef9d7c2a8e",
+  "jarSig": "dd505d5c393fdd841debca70b8ac0543e6f690a9b862b80967bb43c7d395e6a065c2f64690f9082556a390852c2aad205f10e5350ce41aa378e859ad4f19a00d",
+  "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02"
+}
