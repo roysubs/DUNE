@@ -1,13 +1,15 @@
 {
-  "version": "0.1.67",
+  "version": "0.1.70",
   "major": 0,
   "minor": 1,
-  "patch": 67,
-  "lastBuildTime": "2026-12-07T14:14:35Z",
-  "assetsVersion": 1,
-  "assetsCurrent": 1,
-  "jarUrl": "https://github.com/roysubs/DUNE/releases/download/v0.1.67/dune.jar",
-  "jarSha256": "fee740d81e9e36468311804d4d58b19d926c877d84058d400c5a9cef9d7c2a8e",
-  "jarSig": "dd505d5c393fdd841debca70b8ac0543e6f690a9b862b80967bb43c7d395e6a065c2f64690f9082556a390852c2aad205f10e5350ce41aa378e859ad4f19a00d",
-  "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02"
+  "patch": 70,
+  "lastBuildTime": "2026-12-07T15:13:31Z",
+  "assetsVersion": 2,
+  "assetsCurrent": 2,
+  "jarUrl": "https://github.com/roysubs/DUNE/releases/download/v0.1.70/dune.jar",
+  "jarSha256": "739e795d232dabc71b89d6d25de1d8a63fa187ad570f7b3e51a3c5e74fbf02c9",
+  "jarSig": "77ab239b7a792c845e6a7aad4ad21c59bf3c6cafb4926a9c59751c3a71c02b5231c7b8bfc4b9d7c91bc76e6243b49e1faf7774560c419229bb24651e1141f509",
+  "signKey": "302a300506032b657003210028f1c3faf2d154bcfe005002cfdbf61d1ea0d274d8675558a4c22d79c1ed3b02",
+  "fullVersion": "0.1.70",
+  "fullJarSig": "77ab239b7a792c845e6a7aad4ad21c59bf3c6cafb4926a9c59751c3a71c02b5231c7b8bfc4b9d7c91bc76e6243b49e1faf7774560c419229bb24651e1141f509"
 }
